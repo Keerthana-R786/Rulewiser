@@ -1,0 +1,6 @@
+{
+  "name": "rulewiser",
+  "blocks": {
+    "entry": "src/main.tsx"
+  }
+}
